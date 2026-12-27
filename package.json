@@ -1,0 +1,10 @@
+{
+  "name": "pvz",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "encrypt": "node tools/encrypt.mjs",
+    "test": "node --test"
+  }
+}

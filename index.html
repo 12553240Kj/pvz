@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'self'; font-src data:; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<title>Закрытая страница</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231b3c8c'/%3E%3Cpath d='M11 15v-3a5 5 0 0 1 10 0v3M9 15h14v9H9z' fill='none' stroke='%23fff' stroke-width='2.4'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="unlock.css">
+<script type="module" src="js/unlock.js"></script>
+</head>
+<body>
+<main>
+  <h1>Закрытая страница</h1>
+  <p>Содержимое зашифровано. Чтобы прочитать его, введите пароль.</p>
+  <form id="unlock" novalidate>
+    <input type="text" name="username" value="pvz" autocomplete="username" hidden>
+    <label for="password">Пароль</label>
+    <div class="row">
+      <input id="password" name="password" type="password" autocomplete="current-password" autocapitalize="none" autocorrect="off" spellcheck="false" aria-describedby="message">
+      <button type="button" id="reveal" aria-pressed="false" aria-controls="password">Показать</button>
+    </div>
+    <p id="message" role="alert"></p>
+    <button type="submit" id="open">Открыть</button>
+  </form>
+  <noscript><p>Для расшифровки нужен JavaScript. Включите его и обновите страницу.</p></noscript>
+</main>
+</body>
+</html>

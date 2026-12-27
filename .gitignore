@@ -1,0 +1,15 @@
+# Открытый текст и пароль сюда попадать не должны
+*
+!.gitignore
+!.nojekyll
+!README.md
+!index.html
+!unlock.css
+!payload.json
+!package.json
+!js/
+!js/*.js
+!tools/
+!tools/*.mjs
+!test/
+!test/*.mjs
